@@ -4,39 +4,54 @@
   <a href="README.ja.md">日本語</a>
 </div>
 
-<h1 align="center">Привет! Я Александр Рванов 👋</h1>
-<p align="center"><b>Fullstack-разработчик | Python • Django • PostgreSQL • JavaScript</b></p>
+# Александр Рванов — Fullstack-разработчик (Python / Django)
+
+Разрабатываю веб-приложения полного цикла: от анализа требований и проектирования архитектуры БД до реализации серверной логики, интерфейса и релиза.
+
+### Ключевые результаты
+* ⚡ **Ускорил загрузку страниц на 70%** за счёт оптимизации SQL-запросов, кэширования и сжатия статики.
+* 🗄 **Сократил время обработки запросов к БД на 40%** благодаря настройке индексов и рефакторингу ORM.
+* 📦 **Уменьшил размер фронтенд-бандла на 35%** через минификацию CSS/JS и оптимизацию изображений.
+* 🔍 Обеспечил время отклика системы поиска и фильтрации **< 200 мс**.
 
 ---
 
-### Обо мне
-* 💻 Самостоятельно запускаю веб-приложения, CRM-системы и интернет-магазины от проектирования БД до релиза.
-* 🚀 Специализируюсь на оптимизации производительности (ускорение загрузки страниц до **70%**, отклик поиска **< 200 мс**).
-* 🎓 Выпускник ДВГУПС по направлению «Информационные системы и технологии» (2025).
-* 📍 Краснодар • Открыт к удалённой работе и гибриду.
+### Технологический стек
 
-### Мой стек
-<p>
-  <img src="https://skillicons.dev" alt="Мой стек" />
-</p>
+**Backend:**
+![Python](https://shields.io)
+![Django](https://shields.io)
+![DjangoREST](https://shields.io)
+![FastAPI](https://shields.io)
+![C#](https://shields.io)
+![.NET](https://shields.io)
+![Laravel](https://shields.io)
+![Kotlin](https://shields.io)
 
-### Статистика GitHub
-<p align="center">
-  <img src="https://vercel.app" height="165" alt="Статистика" />
-  <img src="https://vercel.app" height="165" alt="Языки" />
-</p>
+**Базы данных и хранилища:**
+![PostgreSQL](https://shields.io)
+![MicrosoftSQLServer](https://shields.io)
+![Redis](https://shields.io)
 
-### Главные репозитории
-
-| Проект | Описание | Стек |
-| :--- | :--- | :--- |
-| **[ClothingStore](https://github.com)** | Полноценный интернет-магазин: каталог, 12 моделей БД, корзина, оплата, профиль | Python, Django, PostgreSQL, JS |
-| **[Pizzeria](https://github.com)** | Конструктор пиццы с выбором ингредиентов и онлайн-заказом | Python, Django, HTML/CSS |
-| **[Bus-Station-DBMS](https://github.com)** | Система управления базами данных автовокзала | C#, SQL |
+**Frontend и инструменты:**
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![TailwindCSS](https://shields.io)
+![Bootstrap](https://shields.io)
+![Git](https://shields.io)
+![Linux](https://shields.io)
+![Figma](https://shields.io)
 
 ---
 
-### Связь со мной
-[![Telegram](https://shields.io)](https://t.me)
-[![Gmail](https://shields.io)](mailto:alexxxander1052@gmail.com)
+### Избранные проекты
+* **[ClothingStore](https://github.com)** — интернет-магазин одежды (15+ страниц, 12 моделей БД, корзина, оплата, личный кабинет).
+* **[Pizzeria](https://github.com)** — веб-сервис с интерактивным конструктором пиццы и оформлением заказов.
+* **[Bus-Station-DBMS](https://github.com)** — система управления базой данных автовокзала на C#.
 
+---
+
+### Контакты
+* **Telegram:** [@Alexxxander4](https://t.me)
+* **Email:** alexxxander1052@gmail.com
