@@ -1,5 +1,5 @@
 <div align="right">
-  <a href="README.ru.md"><b>Русский</b></a> | 
+  <a href="README.md"><b>English</b></a> | 
   <a href="README.ja.md">日本語</a>
 </div>
 
