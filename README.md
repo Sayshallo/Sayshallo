@@ -1,4 +1,4 @@
-<a href="README.ru.md">Русский</a> | <a href="README.ja.md">日本語</a></div>
+<a href="README.ru.md">Русский</a> | <a href="README.jp.md">日本語</a></div>
 
 # Alexander Rvanov — Fullstack Developer
 
