@@ -7,8 +7,7 @@
 # Александр Рванов — Fullstack-разработчик
 
 **Специализация:** `Python` • `Django` • `PostgreSQL` • `JavaScript`  
-**Локация:** Краснодар (готов к удалённой работе, гибриду и командировкам)  
-**Контакты:** [Telegram](https://t.me) | [Email](mailto:alexxxander1052@gmail.com) | `+7 999 087-95-44`
+**Контакты:** [Telegram](https://t.me/Alexxxander4) | [Email](mailto:alexxxander1052@gmail.com)
 
 ---
 
@@ -48,7 +47,6 @@ Fullstack-разработчик с опытом самостоятельног�
 | **[Pizzeria](https://github.com)** | `Python` `Django` `HTML/CSS` `JS` | Веб-приложение пиццерии с конструктором заказа из доступных ингредиентов. |
 | **[Bus-Station-DBMS](https://github.com)** | `C#` `.NET` `SQL` | Система управления базой данных автовокзала (расписание, маршруты, билеты). |
 | **[brandsAnalysis](https://github.com)** | `Python` `CSV` | Инструмент для анализа и агрегации рейтингов брендов из табличных данных. |
-| **[AdPlatforms](https://github.com)** | `C#` `.NET` | Backend-сервис для управления рекламными площадками. |
 
 ---
 
