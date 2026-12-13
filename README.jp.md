@@ -1,4 +1,4 @@
-<div align="right"><a href="README.md">English</a> | <a href="README.ru.md">Русский</a>
+<div align="right"><a href="README.md">English</a> | <a href="README.ru.md">Русский</a> </div>
 
 # アレクサンドル・ルヴァノフ (Alexander Rvanov) — フルスタックエンジニア
 
