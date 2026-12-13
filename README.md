@@ -1,65 +1,66 @@
-<div align="right">
-  <a href="README.md"><b>Русский</b></a> | 
-  <a href="README.en.md">English</a> | 
-  <a href="README.ja.md">日本語</a>
-</div>
+<div align="right"><b>English</b> | <a href="README.ru.md">Русский</a> | <a href="README.ja.md">日本語</a></div>
 
-# Александр Рванов — Fullstack-разработчик
+# Alexander Rvanov — Fullstack Developer
 
-**Специализация:** `Python` • `Django` • `PostgreSQL` • `JavaScript`  
-**Контакты:** [Telegram](https://t.me/Alexxxander4) | [Email](mailto:alexxxander1052@gmail.com)
+**Stack:** Python • Django • PostgreSQL • JavaScript  
+**Contact:** [Telegram](https://t.me/Alexxxander4) | [Email](mailto:alexxxander1052@gmail.com)
 
 ---
 
-### Профиль
-Fullstack-разработчик с опытом самостоятельного создания коммерческих веб-приложений, CRM-систем и e-commerce платформ с нуля. Закрываю весь цикл разработки:
-1. **Проектирование:** сбор требований, анализ конкурентов, UML-моделирование, дизайн и UX-прототипы в Figma.
-2. **Backend и БД:** архитектура реляционных баз данных, оптимизация SQL и ORM, разработка REST API и бизнес-логики.
-3. **Frontend и релиз:** адаптивная вёрстка, клиентская логика, оптимизация скорости загрузки и деплой.
+### Summary
+
+Fullstack Developer experienced in building commercial web applications, CRM systems, and e-commerce platforms from scratch. I handle the complete development lifecycle:
+
+1. **Design & Planning:** requirements gathering, competitor analysis, UML modeling, UI design, and UX prototyping in Figma.
+2. **Backend & Databases:** relational database architecture, SQL and ORM optimization, REST API, and business logic development.
+3. **Frontend & Release:** responsive layout, client-side logic, load speed optimization, and deployment.
 
 ---
 
-### Измеримые результаты работы
-* **+70% к скорости загрузки страниц** — оптимизация тяжёлых SQL-запросов, внедрение кэширования и сжатие статики.
-* **-40% времени выполнения запросов к БД** — грамотное индексирование таблиц и рефакторинг ORM-запросов.
-* **-35% веса фронтенд-бандла** — минификация скриптов/стилей и оптимизация изображений.
-* **< 200 мс отклик поиска** — быстрая многопараметрическая фильтрация товаров в каталоге.
-* **4+ реализованных проекта** — включая запуск интернет-магазина с нуля до продакшена.
+### Key Achievements
+
+* **+70% page load speed** — optimized heavy SQL queries, implemented caching, and compressed static assets.
+* **-40% database query execution time** — applied proper table indexing and refactored ORM queries.
+* **-35% frontend bundle size** — minified scripts/styles and optimized images.
+* **< 200 ms search response time** — built fast multi-parameter product filtering in the catalog.
+* **4+ completed projects** — including taking an e-commerce store from scratch to production.
 
 ---
 
-### Опыт работы
+### Work Experience
 
-#### Fullstack-разработчик | Freelance / Самозанятость
-*Сентябрь 2024 — Настоящее время*
-* Разработка веб-приложений, лендингов и внутренних CRM-систем.
-* Проектирование схем БД, написание миграций и сложных запросов в `PostgreSQL` и `MS SQL`.
-* Реализация серверной логики на `Python / Django` (а также опыт разработки на `C#`, `Kotlin` и `PHP / Laravel`), настройка маршрутизации, middleware, сессий и административных панелей.
-* Создание адаптивных интерфейсов (`HTML5`, `CSS3`, `JavaScript`, `Tailwind CSS`, `Bootstrap`, `AJAX`) по собственным макетам из `Figma`.
+#### Fullstack Developer | Freelance / Self-Employed
+*September 2024 — Present*
+
+* Developing web applications, landing pages, and internal CRM systems.
+* Designing database schemas, writing migrations, and crafting complex queries in PostgreSQL and MS SQL.
+* Implementing server-side logic in Python / Django (with additional experience in C#, Kotlin, and PHP / Laravel), configuring routing, middleware, sessions, and admin panels.
+* Building responsive interfaces (HTML5, CSS3, JavaScript, Tailwind CSS, Bootstrap, AJAX) based on custom Figma mockups.
 
 ---
 
-### Портфолио проектов на GitHub
+### GitHub Project Portfolio
 
-| Проект | Стек | Что реализовано |
+| Project | Stack | Key Features |
 | :--- | :--- | :--- |
-| **[ClothingStore](https://github.com)** | `Python` `Django` `PostgreSQL` `JS` | Полноценный интернет-магазин: 15+ страниц, 12 моделей БД, каталог, корзина, оплата и личный кабинет. |
-| **[Pizzeria](https://github.com)** | `Python` `Django` `HTML/CSS` `JS` | Веб-приложение пиццерии с конструктором заказа из доступных ингредиентов. |
-| **[Bus-Station-DBMS](https://github.com)** | `C#` `.NET` `SQL` | Система управления базой данных автовокзала (расписание, маршруты, билеты). |
-| **[brandsAnalysis](https://github.com)** | `Python` `CSV` | Инструмент для анализа и агрегации рейтингов брендов из табличных данных. |
+| **[ClothingStore](https://github.com)** | Python Django PostgreSQL JS | Full-featured e-commerce store: 15+ pages, 12 DB models, catalog, shopping cart, checkout, and user account. |
+| **[Pizzeria](https://github.com)** | Python Django HTML/CSS JS | Pizzeria web application featuring a custom order builder with available ingredients. |
+| **[Bus-Station-DBMS](https://github.com)** | C# .NET SQL | Bus station database management system (schedules, routes, ticketing). |
+| **[brandsAnalysis](https://github.com)** | Python CSV | Tool for analyzing and aggregating brand ratings from tabular data. |
 
 ---
 
-### Карта компетенций
+### Skills
 
-* **Языки программирования:** `Python`, `JavaScript (ES6+)`, `C#`, `SQL`, `PHP`, `Kotlin`
-* **Backend-фреймворки:** `Django`, `Django REST Framework`, `FastAPI`, `.NET Core / Framework`, `ASP.NET`, `Laravel`
-* **Базы данных и хранилища:** `PostgreSQL`, `MS SQL Server`, `Redis`, `S3-совместимые хранилища`
-* **Frontend:** `HTML5`, `CSS3`, `Tailwind CSS`, `Bootstrap`, `AJAX`
-* **Инструменты и практики:** `Git`, `GitHub`, `CI/CD`, `Pytest`, `Linux`, `Figma`, `UML`, `REST API / JSON API`, `Алгоритмы и структуры данных`
+* **Programming Languages:** Python, JavaScript (ES6+), C#, SQL, PHP, Kotlin
+* **Backend Frameworks:** Django, Django REST Framework, FastAPI, .NET Core / Framework, ASP.NET, Laravel
+* **Databases & Storage:** PostgreSQL, MS SQL Server, Redis, S3-compatible storage
+* **Frontend:** HTML5, CSS3, Tailwind CSS, Bootstrap, AJAX
+* **Tools & Practices:** Git, GitHub, CI/CD, Pytest, Linux, Figma, UML, REST API / JSON API, Algorithms and Data Structures
 
 ---
 
-### Образование
-**Дальневосточный государственный университет путей сообщения (ДВГУПС)**, Хабаровск  
-Направление: *Информационные системы и технологии* • Выпуск 2025 г.
+### Education
+
+**Far Eastern State Transport University (FESTU)**, Khabarovsk  
+Major: *Information Systems and Technologies* • Class of 2025
